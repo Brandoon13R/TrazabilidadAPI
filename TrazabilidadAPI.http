@@ -1,0 +1,6 @@
+@TrazabilidadAPI_HostAddress = http://localhost:5267
+
+GET {{TrazabilidadAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
